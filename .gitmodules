@@ -1,0 +1,9 @@
+[submodule "ThirdParty/include/stb"]
+	path = ThirdParty/include/stb
+	url = https://github.com/nothings/stb
+[submodule "ThirdParty/include/magic_enum"]
+	path = ThirdParty/include/magic_enum
+	url = https://github.com/Neargye/magic_enum
+[submodule "ThirdParty/include/xxhash"]
+	path = ThirdParty/include/xxhash
+	url = https://github.com/Cyan4973/xxHash.git
